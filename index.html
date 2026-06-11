@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Para Iandra ❤️ Dia dos Namorados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="appContainer">
+        <!-- Tela capa -->
+        <div id="telaCapa" class="capa">
+            <div class="capa-content">
+                <div class="heart-decoration">❤️</div>
+                <h1>Para Iandra</h1>
+                <div class="frase-bonita" id="fraseCapa">
+                    "Em um universo de infinitas possibilidades,<br>
+                    eu te escolheria todas as vezes."
+                </div>
+                <button class="btn-comecar" id="btnComecar">
+                    📖 Começar livro
+                </button>
+            </div>
+        </div>
+
+        <!-- Tela de perguntas -->
+        <div id="telaQuiz" class="quiz-container">
+        <div class="contador-dias" id="contadorDias"></div>
+            <div class="progresso" id="progresso"></div>
+            <div class="pergunta-texto" id="perguntaTexto">Carregando...</div>
+            <div class="alternativas" id="alternativasDiv"></div>
+            
+            <div class="resposta-area" id="respostaArea">
+                <div class="texto-fofo" id="textoFofo"></div>
+                <img id="fotoAtual" class="foto-nossa" src="" alt="Momento nosso">
+                <div class="botoes-nav">
+                    <button class="btn-proximo" id="btnProximo">Próximo 💕</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Player música -->
+    <div class="music-player">
+        <audio id="audioPlayer" controls loop>
+            <source src="musica/musica.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+        </audio>
+        <button class="btn-music" id="btnMusic">🔊</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
